@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Renzo Soares Silva, Fullstack Developer. React, TypeScript, Node.js, PostgreSQL. Open to junior roles and internships" width="100%" />
+  <img src="./header.svg" alt="Renzo Soares Silva, Fullstack Developer" width="100%" />
 </p>
  
 <p align="center">
@@ -10,7 +10,7 @@
  
 <br />
  
-### About me
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" alt="" width="32" height="32" align="center" />&nbsp; About me</h3>
  
 **I build web applications that are fast, secure and easy to use.**
  
@@ -22,17 +22,42 @@ Fullstack developer (React, TypeScript, Node.js, PostgreSQL) and Computer Scienc
  
 <br />
  
-### Tech stack
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="" width="32" height="32" align="center" />&nbsp; Tech stack</h3>
  
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,vite,figma,nodejs,express,prisma,postgres,supabase,git,githubactions,cloudflare,vercel,docker,linux&perline=9&theme=dark" alt="React, TypeScript, JavaScript, Tailwind, Vite, Figma, Node.js, Express, Prisma, PostgreSQL, Supabase, Git, GitHub Actions, Cloudflare, Vercel, Docker, Linux" />
-  </a>
+<p>
+  <b>Frontend</b><br />
+  <img src="https://img.shields.io/badge/React-1A1A1A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-1A1A1A?style=flat&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-1A1A1A?style=flat&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-1A1A1A?style=flat&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-1A1A1A?style=flat&logo=vite&logoColor=9135FF" alt="Vite" />
+  <img src="https://img.shields.io/badge/Figma-1A1A1A?style=flat&logo=figma&logoColor=F24E1E" alt="Figma" />
+</p>
+ 
+<p>
+  <b>Backend</b><br />
+  <img src="https://img.shields.io/badge/Node.js-1A1A1A?style=flat&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-1A1A1A?style=flat&logo=express&logoColor=FFFFFF" alt="Express" />
+  <img src="https://img.shields.io/badge/PostgreSQL-1A1A1A?style=flat&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Prisma-1A1A1A?style=flat&logo=prisma&logoColor=FFFFFF" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Zod-1A1A1A?style=flat&logo=zod&logoColor=408AFF" alt="Zod" />
+  <img src="https://img.shields.io/badge/JWT-1A1A1A?style=flat&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" />
+</p>
+ 
+<p>
+  <b>Tools</b><br />
+  <img src="https://img.shields.io/badge/Git-1A1A1A?style=flat&logo=git&logoColor=F03C2E" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-1A1A1A?style=flat&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Cloudflare-1A1A1A?style=flat&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Vercel-1A1A1A?style=flat&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Docker-1A1A1A?style=flat&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Vitest-1A1A1A?style=flat&logo=vitest&logoColor=00FF74" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Linux-1A1A1A?style=flat&logo=linux&logoColor=FCC624" alt="Linux" />
 </p>
  
 <br />
  
-### Featured projects
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="" width="32" height="32" align="center" />&nbsp; Featured projects</h3>
  
 <table>
   <tr>
@@ -57,7 +82,11 @@ Fullstack developer (React, TypeScript, Node.js, PostgreSQL) and Computer Scienc
  
 <br />
  
-### Let's connect
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="" width="32" height="32" align="center" />&nbsp; Let's connect</h3>
  
 I'm happy to talk about web development, projects or job opportunities. You can find me on [LinkedIn](https://www.linkedin.com/in/renzoo-dev) or write to **contato@rossosoftware.com**.
+ 
+<p align="center">
+  <img src="./footer.svg" alt="" width="100%" />
+</p>
  
